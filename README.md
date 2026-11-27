@@ -67,16 +67,6 @@ I'm a software engineer who gets genuinely excited about learning how things wor
 
 ---
 
-## 🏆 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mthrigrc&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=7dcfff&area_color=1a1b26&area=true&hide_border=true" alt="Activity graph" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <!--
