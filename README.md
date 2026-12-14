@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Matahari Gracio - Software Engineer" width="100%" />
+<img src="wave-banner.svg" alt="Matahari Gracio - Software Engineer" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Learning+something+new+about+tech+every+day;Game+%E2%80%A2+Web+%E2%80%A2+Mobile+%E2%80%A2+ML)](https://github.com/mthrigrc)
 
