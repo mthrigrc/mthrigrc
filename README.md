@@ -33,9 +33,6 @@ $ cat ~/.focus
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mthrigrc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mthrigrc&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="Top languages" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mthrigrc&theme=tokyonight&hide_border=true&background=1a1b26" alt="Streak" />
 
 </div>
